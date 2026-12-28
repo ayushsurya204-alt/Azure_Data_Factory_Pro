@@ -1,0 +1,16 @@
+{
+	"name": "suryadfpro",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "432a8883-5755-4556-99c5-0c34024f6946",
+		"tenantId": "beac3226-a5c0-4ffe-88cb-b2061b5673c3"
+	}
+}
